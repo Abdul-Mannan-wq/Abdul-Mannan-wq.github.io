@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Abdul Mannan | Software Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abdul Mannan – Software Engineering undergraduate at COMSATS Sahiwal. Java, Web Development, Data Structures.">
+    <meta name="author" content="Abdul Mannan">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NOISE OVERLAY -->
+<div class="noise"></div>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <a class="logo" href="#home">AM</a>
+
+    <ul class="nav-links">
+        <li><a href="#about" data-text="About">About</a></li>
+        <li><a href="#skills" data-text="Skills">Skills</a></li>
+        <li><a href="#projects" data-text="Projects">Projects</a></li>
+        <li><a href="#contact" data-text="Contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+        <button id="themeToggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <a href="Resume.pdf" download class="nav-btn">Resume <i class="fas fa-arrow-down"></i></a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="#about" class="mob-link">About</a></li>
+        <li><a href="#skills" class="mob-link">Skills</a></li>
+        <li><a href="#projects" class="mob-link">Projects</a></li>
+        <li><a href="#contact" class="mob-link">Contact</a></li>
+        <li><a href="Resume.pdf" download class="mob-link">Download Resume</a></li>
+    </ul>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-bg">
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="grid-lines"></div>
+    </div>
+
+    <div class="hero-content">
+        <div class="hero-badge"><span class="badge-dot"></span> Available for Internships</div>
+
+        <h1 class="hero-title">
+            <span class="line-wrap"><span class="line">Abdul</span></span>
+            <span class="line-wrap"><span class="line">Mannan</span></span>
+        </h1>
+
+        <p class="hero-sub">Software Engineering Undergraduate<br>
+        <span class="accent">COMSATS University</span> · Sahiwal Campus</p>
+
+        <div class="hero-tags">
+            <span>Java</span>
+            <span>Web Dev</span>
+            <span>Data Structures</span>
+            <span>C++</span>
+        </div>
+
+        <div class="hero-cta">
+            <a href="#projects" class="btn-primary">View Work <i class="fas fa-arrow-right"></i></a>
+            <a href="#contact" class="btn-ghost">Get in Touch</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div class="img-frame">
+            <img src="profile.jpg" alt="Abdul Mannan" loading="eager">
+        </div>
+        <div class="img-deco deco1"></div>
+        <div class="img-deco deco2"></div>
+    </div>
+
+    <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about-section reveal">
+    <div class="container">
+        <div class="section-label">/ About Me</div>
+        <div class="about-grid">
+            <div class="about-text">
+                <h2>Building software with <em>purpose</em> and precision</h2>
+                <p>I'm a motivated Software Engineering undergraduate at COMSATS University Islamabad, Sahiwal Campus. I have a genuine passion for turning problems into elegant solutions—whether that's a well-structured Java application or a responsive web interface.</p>
+                <p>Beyond code, I bring skills in content writing, research analysis, and lead generation, making me a versatile contributor to any team.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-num">3+</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num">2024</span>
+                        <span class="stat-label">Started B.Sc. SE</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num">6+</span>
+                        <span class="stat-label">Skills Acquired</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-card-wrap">
+                <div class="about-card">
+                    <div class="ac-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Education</span>
+                    </div>
+                    <h4>COMSATS University Islamabad</h4>
+                    <p>Sahiwal Campus</p>
+                    <p class="ac-degree">B.Sc. Software Engineering</p>
+                    <span class="ac-year">2024 — Present</span>
+                </div>
+                <div class="about-card">
+                    <div class="ac-header">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Experience</span>
+                    </div>
+                    <h4>Research Analyst (Remote)</h4>
+                    <p>Silverlight Research</p>
+                    <ul class="exp-list">
+                        <li>Managed projects & client outreach</li>
+                        <li>Oversaw lead generation campaigns</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section skills-section reveal">
+    <div class="container">
+        <div class="section-label">/ Skills</div>
+        <h2 class="section-title">Tools & Technologies</h2>
+
+        <div class="skills-grid">
+            <div class="skill-card" data-level="90">
+                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                <div class="skill-info">
+                    <h4>Java</h4>
+                    <p>OOP · File Handling · Collections</p>
+                    <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+                </div>
+                <span class="skill-pct">Advanced</span>
+            </div>
+
+            <div class="skill-card" data-level="75">
+                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                <div class="skill-info">
+                    <h4>HTML / CSS</h4>
+                    <p>Semantic · Responsive · Flexbox</p>
+                    <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+                </div>
+                <span class="skill-pct">Proficient</span>
+            </div>
+
+            <div class="skill-card" data-level="65">
+                <div class="skill-icon"><i class="fab fa-js"></i></div>
+                <div class="skill-info">
+                    <h4>JavaScript</h4>
+                    <p>DOM · Events · UI Logic</p>
+                    <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+                </div>
+                <span class="skill-pct">Intermediate</span>
+            </div>
+
+            <div class="skill-card" data-level="60">
+                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                <div class="skill-info">
+                    <h4>C++</h4>
+                    <p>Data Structures · Algorithms</p>
+                    <div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div>
+                </div>
+                <span class="skill-pct">Intermediate</span>
+            </div>
+
+            <div class="skill-card" data-level="55">
+                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                <div class="skill-info">
+                    <h4>Python</h4>
+                    <p>Basics · Scripting</p>
+                    <div class="skill-bar"><div class="skill-fill" style="--w:55%"></div></div>
+                </div>
+                <span class="skill-pct">Learning</span>
+            </div>
+
+            <div class="skill-card" data-level="70">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <div class="skill-info">
+                    <h4>SQL</h4>
+                    <p>Queries · Database Design</p>
+                    <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+                </div>
+                <span class="skill-pct">Proficient</span>
+            </div>
+        </div>
+
+        <div class="soft-skills">
+            <span>Content Writing</span>
+            <span>Research Analysis</span>
+            <span>Lead Generation</span>
+            <span>Software Testing</span>
+            <span>Creative Thinking</span>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section projects-section reveal">
+    <div class="container">
+        <div class="section-label">/ Projects</div>
+        <h2 class="section-title">Selected Work</h2>
+
+        <div class="projects-grid">
+            <div class="project-card featured">
+                <div class="proj-number">01</div>
+                <div class="proj-icon"><i class="fas fa-book"></i></div>
+                <div class="proj-content">
+                    <h3>Library Management System</h3>
+                    <p>A full-featured Java application leveraging file I/O to manage book inventories, track issue/return records, and automate late fee calculations. Built with clean OOP architecture.</p>
+                    <div class="proj-tags">
+                        <span>Java</span>
+                        <span>File I/O</span>
+                        <span>OOP</span>
+                    </div>
+                </div>
+                <a href="https://github.com/Abdul-Mannan-wq" target="_blank" class="proj-link">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="proj-number">02</div>
+                <div class="proj-icon"><i class="fas fa-user-graduate"></i></div>
+                <div class="proj-content">
+                    <h3>Student Management System</h3>
+                    <p>C++ project implementing core data structures (linked lists, arrays) for efficient management of student records, grades, and enrollment data.</p>
+                    <div class="proj-tags">
+                        <span>C++</span>
+                        <span>Data Structures</span>
+                        <span>Algorithms</span>
+                    </div>
+                </div>
+                <a href="https://github.com/Abdul-Mannan-wq" target="_blank" class="proj-link">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="proj-number">03</div>
+                <div class="proj-icon"><i class="fas fa-globe"></i></div>
+                <div class="proj-content">
+                    <h3>Personal Portfolio</h3>
+                    <p>This responsive portfolio website—built from scratch using HTML, CSS, and vanilla JavaScript with dark/light theme switching and scroll animations.</p>
+                    <div class="proj-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <a href="https://github.com/Abdul-Mannan-wq" target="_blank" class="proj-link">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section reveal">
+    <div class="container">
+        <div class="section-label">/ Contact</div>
+        <div class="contact-wrap">
+            <div class="contact-left">
+                <h2>Let's work <em>together</em></h2>
+                <p>I'm actively seeking internship opportunities and collaborations. Whether you have a project in mind or just want to connect — my inbox is open.</p>
+                <a href="mailto:Wains322@gmail.com" class="btn-primary contact-btn">
+                    <i class="fas fa-envelope"></i> Say Hello
+                </a>
+            </div>
+            <div class="contact-right">
+                <div class="contact-item">
+                    <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <span>Email</span>
+                        <a href="mailto:Wains322@gmail.com">Wains322@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="ci-icon"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <span>Phone</span>
+                        <a href="tel:03093245143">03093245143</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="ci-icon"><i class="fab fa-github"></i></div>
+                    <div>
+                        <span>GitHub</span>
+                        <a href="https://github.com/Abdul-Mannan-wq" target="_blank">Abdul-Mannan-wq</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="ci-icon"><i class="fab fa-linkedin"></i></div>
+                    <div>
+                        <span>LinkedIn</span>
+                        <a href="#" target="_blank">Connect with me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-inner">
+        <span class="logo">AM</span>
+        <p>© 2026 Abdul Mannan · Crafted with care</p>
+        <div class="footer-links">
+            <a href="https://github.com/Abdul-Mannan-wq" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="mailto:Wains322@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
